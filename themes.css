@@ -155,6 +155,15 @@ dialog,.works strong {scrollbar-color:var(--line) transparent}
   .works p {text-wrap:pretty}
   .works a:nth-child(odd of :not([hidden])):nth-last-child(1 of :not([hidden])){grid-column:1/-1}
 }
+@media (min-width:1200px) {
+  [data-theme=pixels] main::before {
+    /* Match night.svg's 300 × 120 viewBox so the fade starts at the artwork's edge. */
+    left:auto;
+    height:100%;
+    aspect-ratio:5 / 2;
+    mask-image:linear-gradient(to right,transparent,#000 38%);
+  }
+}
 @media(max-width:850px) {
   [data-theme=pixels] main {padding:26px}
   [data-theme=pixels] main::before {background-position:calc(100% + 60px) bottom}
