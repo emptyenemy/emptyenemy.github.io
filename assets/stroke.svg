@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 57" preserveAspectRatio="none">
+  <defs>
+    <filter id="ink" x="-4%" y="-15%" width="108%" height="130%">
+      <feTurbulence type="fractalNoise" baseFrequency=".06 .64" numOctaves="3" seed="41" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="11" xChannelSelector="R" yChannelSelector="B"/>
+    </filter>
+  </defs>
+  <g fill="#ff282e" filter="url(#ink)">
+    <path d="M5 46Q125 13 450 8L410 11 580 6 531 10 645 8Q390 21 189 42L258 31 16 53 53 44Z"/>
+    <path d="M37 33Q208 4 517 5Q216 12 37 33M155 51L446 20 197 43Z M0 37L38 30 26 34Z"/>
+  </g>
+</svg>
